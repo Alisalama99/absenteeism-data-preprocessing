@@ -1,5 +1,9 @@
 # 📋 Absenteeism Data Preprocessing Using Pandas
 
+## Note
+
+This project was completed as part of the **365 Data Science** course curriculum. The dataset and project scenario were provided by the course instructors. The code, preprocessing workflow, and implementation in this repository represent my own completed solution developed during the course.
+
 ## Overview
 
 This project demonstrates a complete preprocessing workflow for an employee absenteeism dataset using Pandas.
